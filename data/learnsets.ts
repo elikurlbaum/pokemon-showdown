@@ -60063,6 +60063,7 @@ export const Learnsets: import('../sim/dex-species').ModdedLearnsetDataTable = {
 			gigaimpact: ["9M"],
 			grassknot: ["9M"],
 			gyroball: ["9M"],
+			hammerarm: ["9M"],
 			headbutt: ["9M"],
 			heatwave: ["9M"],
 			hyperbeam: ["9M"],

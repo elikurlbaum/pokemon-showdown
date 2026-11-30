@@ -44,7 +44,7 @@ export const Formats: import("../sim/dex-formats").FormatList = [
 			"+Future",
 			"Sketch Post-Gen 7 Moves",
 		],
-		banlist: ["Dark Void", "Coaching", "Swagger", "Assist"],
+		banlist: ["Dark Void", "Coaching", "Swagger", "Assist", "Illegal"],
 		unbanlist: [],
 		bestOfDefault: true,
 		challengeShow: true,
