@@ -17,8 +17,7 @@ New sections will be added to the bottom of the specified column.
 The column value will be ignored for repeat sections.
 */
 
-export const Formats: import('../sim/dex-formats').FormatList = [
-
+export const Formats: import("../sim/dex-formats").FormatList = [
 	// Pokemon Draft League
 	///////////////////////////////////////////////////////////////////
 
@@ -27,23 +26,25 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	{
 		name: "[Gen 9 Champions] PDL Season 3",
-		mod: 'champions',
+		mod: "champions",
 		gameType: "doubles",
 		effectType: "Format",
 		desc: "PDL Season 3!",
 		ruleset: [
 			"Team Preview",
+			"Obtainable",
 			"Species Clause",
 			"Nickname Clause",
 			"Item Clause = 1",
 			"Adjust Level Down = 50",
 			"VGC Timer",
 			"Picked Team Size = Auto",
-			"EV Limit = 66",
 			"Cancel Mod",
-			'Sketch Post-Gen 7 Moves',
+			"+Past",
+			"+Future",
+			"Sketch Post-Gen 7 Moves",
 		],
-		banlist: ['Dark Void', 'Coaching', 'Swagger', "Assist"],
+		banlist: ["Dark Void", "Coaching", "Swagger", "Assist"],
 		unbanlist: [],
 		bestOfDefault: true,
 		challengeShow: true,
