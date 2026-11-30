@@ -44,8 +44,16 @@ export const Formats: import("../sim/dex-formats").FormatList = [
 			"+Future",
 			"Sketch Post-Gen 7 Moves",
 		],
-		banlist: ["Dark Void", "Coaching", "Swagger", "Assist", "Illegal"],
+		banlist: ["Dark Void", "Coaching", "Swagger", "Assist"],
 		unbanlist: [],
+		validateSet(set, teamHas) {
+			const selectedSpecies = this.dex.species.get(set.species);
+			const problems = this.validateSet(set, teamHas) || [];
+			if (selectedSpecies.tier === "Illegal") {
+				problems.push(`${selectedSpecies.name} is not allowed in this format.`);
+			}
+			return problems.length ? problems : null;
+		},
 		bestOfDefault: true,
 		challengeShow: true,
 		searchShow: true,
